@@ -14,6 +14,8 @@ import sys
 import xml.etree.ElementTree as ET
 
 
+import utils.transport
+import utils.session
 def _resolve_coverage_path(requested):
     """Locate the cobertura.xml file, falling back to known tarpaulin output dirs."""
     candidates = [requested]
